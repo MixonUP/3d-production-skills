@@ -1,0 +1,4 @@
+interface:
+  display_name: "Цветовая согласованность"
+  short_description: "Палитра, matching и временной дрейф AI-видео"
+  default_prompt: "Используй $cinema-color-continuity: составь план согласования цвета между планами и проверки дрейфа."

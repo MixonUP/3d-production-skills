@@ -1,0 +1,4 @@
+interface:
+  display_name: "Лицо и движения персонажа"
+  short_description: "Слои мимики движения и липсинк по аудио"
+  default_prompt: "Используй $expressive-avatar-runtime для соответствующей части проекта и подготовь проверяемый результат."
